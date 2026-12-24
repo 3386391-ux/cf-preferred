@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """每小时检测可用 ProxyIP（访问 Cloudflare 托管站点的中转），生成 proxyip.json。"""
-import json, socket, ssl, sys, time
+import json, socket, ssl, statistics, sys, time
 from datetime import datetime, timezone
 
 CANDIDATES = [
@@ -42,8 +42,18 @@ def check(host):
             "total_ms": int((time.time() - start) * 1000)}
 
 def main():
-    results = [r for r in (check(h) for h in CANDIDATES) if r]
-    results.sort(key=lambda x: x["total_ms"])
+    # 每个候选测 3 轮，取中位数，避免单次抖动误判；延迟最低排最前
+    results = []
+    for host in CANDIDATES:
+        runs = [r for r in (check(host) for _ in range(3)) if r]
+        if not runs:
+            continue
+        best = min(runs, key=lambda x: x["total_ms"])
+        best["total_ms"] = int(statistics.median(r["total_ms"] for r in runs))
+        best["tcp_ms"] = int(statistics.median(r["tcp_ms"] for r in runs))
+        best["rounds_ok"] = len(runs)
+        results.append(best)
+    results.sort(key=lambda x: (x["total_ms"], x["tcp_ms"]))
     if not results:
         print("no proxyip available, keeping old file", file=sys.stderr)
         sys.exit(1)

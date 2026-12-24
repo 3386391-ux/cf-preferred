@@ -24,6 +24,18 @@ CANDIDATES = [
     "hk.william.us.ci",
     "sg.william.us.ci",
     "jp.william.us.ci",
+    "proxyip.us.fxxk.dedyn.io",
+    "proxyip.sg.fxxk.dedyn.io",
+    "proxyip.jp.fxxk.dedyn.io",
+    "proxyip.hk.fxxk.dedyn.io",
+    "proxy.mia.xx.kg",
+    "bpb.yousef.isegaro.com",
+    "ts.hpc.tw",
+    "bestproxy.onecf.eu.org",
+    "edgetunnel.anycast.eu.org",
+    "proxyip.ru.cmliussss.net",
+    "proxyip.ch.cmliussss.net",
+    "proxyip.lv.cmliussss.net",
 ]
 
 def check(host):

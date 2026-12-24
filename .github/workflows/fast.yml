@@ -1,0 +1,29 @@
+name: Update preferred domain every 10 minutes
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cf-preferred-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch China three-carrier IPs and update preferred domain DNS
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
+        run: |
+          python3 update_ips.py
+          python3 update_dns.py || true
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ips.json
+          git diff --cached --quiet || git commit -m "Update preferred IPs $(date -u +%F' '%T) UTC"
+          git push

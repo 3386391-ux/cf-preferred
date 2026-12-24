@@ -1,25 +1,35 @@
 {
-  "updated_at": "2026-12-24T12:05:55.563261+00:00",
+  "updated_at": "2026-12-24T12:10:34.861351+00:00",
   "proxyips": [
     {
+      "host": "tw.william.us.ci",
+      "port": 443,
+      "tcp_ms": 549,
+      "total_ms": 1104
+    },
+    {
+      "host": "kr.william.us.ci",
+      "port": 443,
+      "tcp_ms": 340,
+      "total_ms": 1167
+    },
+    {
+      "host": "proxyip.kr.cmliussss.net",
+      "port": 443,
+      "tcp_ms": 1339,
+      "total_ms": 1881
+    },
+    {
+      "host": "proxyip.nl.cmliussss.net",
+      "port": 443,
+      "tcp_ms": 2070,
+      "total_ms": 2471
+    },
+    {
       "host": "proxyip.hk.cmliussss.net",
-      "port": 443
-    },
-    {
-      "host": "proxyip.sg.cmliussss.net",
-      "port": 443
-    },
-    {
-      "host": "proxyip.jp.cmliussss.net",
-      "port": 443
-    },
-    {
-      "host": "proxyip.cmliussss.net",
-      "port": 443
-    },
-    {
-      "host": "proxyip.us.cmliussss.net",
-      "port": 443
+      "port": 443,
+      "tcp_ms": 2349,
+      "total_ms": 2942
     }
   ]
 }

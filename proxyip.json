@@ -1,0 +1,25 @@
+{
+  "updated_at": "2026-12-24T12:05:55.563261+00:00",
+  "proxyips": [
+    {
+      "host": "proxyip.hk.cmliussss.net",
+      "port": 443
+    },
+    {
+      "host": "proxyip.sg.cmliussss.net",
+      "port": 443
+    },
+    {
+      "host": "proxyip.jp.cmliussss.net",
+      "port": 443
+    },
+    {
+      "host": "proxyip.cmliussss.net",
+      "port": 443
+    },
+    {
+      "host": "proxyip.us.cmliussss.net",
+      "port": 443
+    }
+  ]
+}

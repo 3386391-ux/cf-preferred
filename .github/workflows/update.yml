@@ -11,11 +11,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Fetch three-carrier preferred IPs
-        run: python3 update_ips.py
+        run: |
+          python3 update_ips.py
+          python3 update_proxyip.py || true
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add ips.json
+          git add ips.json proxyip.json
           git diff --cached --quiet || git commit -m "Update preferred IPs $(date -u +%F' '%T) UTC"
           git push

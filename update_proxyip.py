@@ -17,6 +17,13 @@ CANDIDATES = [
     "proxyip.fxxk.dedyn.io",
     "kr.william.us.ci",
     "tw.william.us.ci",
+    "proxyip.au.cmliussss.net",
+    "proxyip.fr.cmliussss.net",
+    "proxyip.ca.cmliussss.net",
+    "proxyip.in.cmliussss.net",
+    "hk.william.us.ci",
+    "sg.william.us.ci",
+    "jp.william.us.ci",
 ]
 
 def check(host):

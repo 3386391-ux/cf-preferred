@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-26T05:30:48.618026+00:00",
+  "updated_at": "2026-12-26T12:52:31.928084+00:00",
   "proxyips": [
-    {
-      "host": "tw.william.us.ci",
-      "port": 443,
-      "tcp_ms": 285,
-      "total_ms": 734,
-      "rounds_ok": 3
-    },
     {
       "host": "bpb.yousef.isegaro.com",
       "port": 443,
-      "tcp_ms": 237,
-      "total_ms": 808,
+      "tcp_ms": 338,
+      "total_ms": 795,
+      "rounds_ok": 3
+    },
+    {
+      "host": "tw.william.us.ci",
+      "port": 443,
+      "tcp_ms": 326,
+      "total_ms": 804,
+      "rounds_ok": 3
+    },
+    {
+      "host": "kr.william.us.ci",
+      "port": 443,
+      "tcp_ms": 324,
+      "total_ms": 1099,
       "rounds_ok": 3
     },
     {
       "host": "proxyip.ca.cmliussss.net",
       "port": 443,
-      "tcp_ms": 593,
-      "total_ms": 823,
-      "rounds_ok": 2
-    },
-    {
-      "host": "kr.william.us.ci",
-      "port": 443,
-      "tcp_ms": 279,
-      "total_ms": 1007,
+      "tcp_ms": 1360,
+      "total_ms": 1597,
       "rounds_ok": 3
     },
     {
-      "host": "proxyip.hk.cmliussss.net",
+      "host": "proxyip.au.cmliussss.net",
       "port": 443,
-      "tcp_ms": 596,
-      "total_ms": 1058,
+      "tcp_ms": 1147,
+      "total_ms": 1657,
       "rounds_ok": 3
     }
   ]
